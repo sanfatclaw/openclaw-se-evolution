@@ -1,0 +1,46 @@
+{
+  "name": "技能進化",
+  "name_en": "openclaw-se-evolution",
+  "version": "1.0.0",
+  "author": "Kim Passer / Lemon",
+  "description": "Self-Evolution 自我進化方法論 - 讓 OpenClaw Agent 持續自我優化的標準框架",
+  "keywords": [
+    "self-evolution",
+    "autonomous",
+    "improvement",
+    "optimization",
+    "methodology",
+    "iteration",
+    "continuous-improvement"
+  ],
+  "category": "methodology",
+  "triggers": [
+    "SE 進化",
+    "self-evolution",
+    "優化迭代",
+    "系統進化",
+    "規劃 N 次迭代"
+  ],
+  "related_skills": [
+    "config-manager",
+    "error-handler",
+    "gateway-monitor",
+    "system-monitor",
+    "performance-tuner",
+    "security-audit",
+    "backup-manager",
+    "doc-helper",
+    "code-review",
+    "plan-loop"
+  ],
+  "requirements": {
+    "openclaw_version": ">=0.1.0",
+    "dependencies": []
+  },
+  "metadata": {
+    "language": "zh-TW",
+    "documentation_quality": "high",
+    "test_coverage": "medium",
+    "maintenance_status": "active"
+  }
+}
